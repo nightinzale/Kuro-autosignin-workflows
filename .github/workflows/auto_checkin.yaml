@@ -8,7 +8,8 @@ on:
 jobs:
   auto-sign:
     runs-on: ubuntu-latest
-
+    env:
+      TZ: Asia/Shanghai
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
