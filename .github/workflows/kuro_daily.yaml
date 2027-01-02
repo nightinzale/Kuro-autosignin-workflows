@@ -3,6 +3,7 @@ name: Auto Checkin Job
 on:
   schedule:
     - cron: '50 0 * * *'
+    - cron: '17 5 * * *'
   workflow_dispatch:
 
 jobs:
